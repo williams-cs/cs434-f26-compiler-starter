@@ -1,0 +1,12 @@
+class Test {
+      void main(string[] args) {
+         int x,y,z;
+	 int a = 0,b = 2,c = 2;
+	 x = a + b;
+	 y = x + 11;
+	 z = c + c;
+ 	 Library.printi(x);	
+ 	 Library.printi(y);	
+	 Library.printi(c + 11);
+      }
+}

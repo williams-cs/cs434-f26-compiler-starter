@@ -1,0 +1,14 @@
+class Test {
+      int f;
+      void main(string[] args) {
+      	   Test t = new Test();
+	   int a;
+	   int x,y,z;
+	   x = t.f;
+	   y = x;
+	   z = y;
+	   a = t.f;
+	   t.f = 11;		   
+	   Library.printi(z + a);
+      }
+}

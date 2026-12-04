@@ -1,0 +1,10 @@
+class Test {
+      void main(string[] args) {
+         int x,y,z;
+	 int a =0,b =2,c =2;
+
+ 	 Library.printi(c);	
+ 	 Library.printi(b);	
+	 Library.printi(a);
+      }
+}

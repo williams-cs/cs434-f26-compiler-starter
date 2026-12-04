@@ -1,0 +1,13 @@
+class Test {
+      void main(string[] args) {
+         int x,y,z,w;
+	 x = 0;
+	 w = x + y;
+	 if (true) {
+	   y = x;
+         } else {
+	   z = y;
+	 }
+	 w=z;
+      }
+}

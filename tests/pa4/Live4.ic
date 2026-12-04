@@ -1,0 +1,13 @@
+class Test {
+
+      int f() {
+      	  return 2;
+      }
+      // run DCE twice to see if call removed incorrectly...
+      void main(string[] args) {
+      	   int x,y;
+	   x = f();
+	   y = f();
+	   Library.printi(y);
+      }
+}

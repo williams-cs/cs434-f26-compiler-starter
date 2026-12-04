@@ -1,0 +1,9 @@
+class Test {
+      void main(string[] args) {
+         int x,y,z;
+	 int a,b,c;
+	 x = a;
+	 y = x;
+	 z = y;
+      }
+}

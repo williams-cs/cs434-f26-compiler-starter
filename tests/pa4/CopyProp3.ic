@@ -1,0 +1,13 @@
+class Test {
+      void main(string[] args) {
+         int x,y,z;
+	 int a=0,b=0,c=0;
+	 x = 0;
+	 while (x < 0) {
+	       a = 2;
+	       Library.printi(a);	
+	       Library.printi(b);	
+	 } 
+	 Library.printi(c);
+      }
+}
